@@ -111,6 +111,8 @@ const Carousel = React.forwardRef<
         return
       }
 
+      // Read the initial scroll state from Embla once the carousel is ready.
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       onSelect(api)
       api.on("reInit", onSelect)
       api.on("select", onSelect)

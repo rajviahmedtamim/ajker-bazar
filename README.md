@@ -19,11 +19,11 @@ See the [product requirements](docs/Ajker-Bazar-PRD.md) and the [feature list](d
 
 ## Tech stack
 
-Next.js 14 (App Router), React 18, TypeScript, Tailwind CSS and shadcn/ui.
+Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS and shadcn/ui.
 
 ## Run it locally
 
-You need Node.js 18.17 or later, and npm.
+You need Node.js 20.9 or later, and npm.
 
 ```bash
 git clone https://github.com/rajviahmedtamim/ajker-bazar.git
